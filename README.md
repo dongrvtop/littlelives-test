@@ -1,4 +1,4 @@
-# Payment System API
+# Payment System
 
 A TypeScript-based payment processing system that handles invoice creation, payment processing, and receipt generation with comprehensive business logic and validation.
 
@@ -9,7 +9,6 @@ The system follows a **service-oriented architecture** with clear separation of 
 - **InvoiceService**: Manages invoice creation, calculation, and lifecycle
 - **PaymentService**: Handles payment processing with concurrency control
 - **ReceiptService**: Generates receipts for completed payments
-- **Express.js API**: RESTful endpoints with middleware for security and rate limiting
 
 ## Design Decisions
 
@@ -113,16 +112,6 @@ The system follows a **service-oriented architecture** with clear separation of 
 - **Issue**: No retry mechanisms or partial failure handling
 - **Impact**: Failed operations require manual intervention
 - **Mitigation**: Implement retry logic and transaction rollback
-
-### 5. No Audit Logging
-- **Issue**: No comprehensive audit trail for financial operations
-- **Impact**: Difficult to track changes and debug issues
-- **Mitigation**: Implement structured logging and audit tables
-
-### 6. Memory Leaks Potential
-- **Issue**: Maps grow indefinitely without cleanup
-- **Impact**: Memory usage increases over time
-- **Mitigation**: Implement data retention policies and cleanup jobs
 
 ## Assumptions
 
