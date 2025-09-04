@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.log
+package-lock.json
+# prisma/migrations
+
+# Logs
+logs
+*.log
+logs/
+npm-debug.log*
+
+# debug
+launch.json
